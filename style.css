@@ -1,0 +1,6 @@
+:root{--bg:#fff;--fg:#1a1a1a;--muted:#666;--line:#e5e5e5;--accent:#c00}
+@media (prefers-color-scheme:dark){:root{--bg:#111;--fg:#eee;--muted:#aaa;--line:#333;--accent:#f55}}
+body{background:var(--bg);color:var(--fg);font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.7;margin:0}
+main{max-width:720px;margin:0 auto;padding:40px 16px}
+h1{font-size:1.8rem;margin:0 0 8px}h2{font-size:1.15rem;margin-top:32px;border-top:1px solid var(--line);padding-top:20px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:.9rem}nav a{margin-right:16px}
